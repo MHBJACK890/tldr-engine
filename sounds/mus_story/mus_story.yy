@@ -10,7 +10,7 @@
   "compression":3,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":88.61537,
+  "duration":110.262856,
   "exportDir":"",
   "name":"mus_story",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"mus_story.ogg",
+  "soundFile":"mus_story.mp3",
   "volume":1.0,
 }

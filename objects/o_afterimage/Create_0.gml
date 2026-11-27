@@ -1,5 +1,6 @@
 drawer = function(_sprite, _index, _xx, _yy, _xscale, _yscale, _angle, _blend, _alpha) {
-    draw_sprite_ext(_sprite, _index, 
+if sprite_exists(_sprite)
+	draw_sprite_ext(_sprite, _index, 
         _xx, _yy, 
         _xscale, _yscale, 
         _angle, _blend, _alpha

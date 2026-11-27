@@ -9,11 +9,11 @@ draw_set_color(white)
 
 if bg != -1 {
 	if bg == spr_ui_saveselect_door {
-		draw_sprite_ext(spr_ui_saveselect_door, 0, 43*2,47*2, 4,4, 0, c_white, (.03 + (sin(o_world.frames/20) * .04)))
-		draw_sprite_ext(spr_ui_saveselect_door, 0, 47*2,48*2, 4,4, 0, c_white, (.03 + (sin(o_world.frames/20) * .04)))
-		draw_sprite_ext(spr_ui_saveselect_door, 0, 43*2,52*2, 4,4, 0, c_white, (.03 + (sin(o_world.frames/20) * .04)))
-		draw_sprite_ext(spr_ui_saveselect_door, 0, 47*2,52*2, 4,4, 0, c_white, (.03 + (sin(o_world.frames/20) * .04)))
-		draw_sprite_ext(spr_ui_saveselect_door, 0, 45*2,50*2, 4,4, 0, c_white, .25)
+		draw_sprite_ext(spr_ui_saveselect_door, o_world.frames/12, 43*2,47*2, 4,4, 0, c_white, (.03 + (sin(o_world.frames/20) * .04)))
+		draw_sprite_ext(spr_ui_saveselect_door, o_world.frames/12, 47*2,48*2, 4,4, 0, c_white, (.03 + (sin(o_world.frames/20) * .04)))
+		draw_sprite_ext(spr_ui_saveselect_door, o_world.frames/12, 43*2,52*2, 4,4, 0, c_white, (.03 + (sin(o_world.frames/20) * .04)))
+		draw_sprite_ext(spr_ui_saveselect_door, o_world.frames/12, 47*2,52*2, 4,4, 0, c_white, (.03 + (sin(o_world.frames/20) * .04)))
+		draw_sprite_ext(spr_ui_saveselect_door, o_world.frames/12, 45*2,50*2, 4,4, 0, c_white, .25)
 	}
 	else if bg == spr_ui_saveselect_fountain {
 		var ia = round_p(image_alpha,.02)
@@ -249,7 +249,7 @@ if state < 2 { // main
 		option_draw(108, 420, loc_string("save_select_ch_files", global.chapter-1), SAVE_SLOTS+3)
 	if language {
         draw_set_font(font_main_ja)
-		option_draw(280, 420, $"{loc("chapter_select_lanswitch")}", SAVE_SLOTS+4)
+		option_draw(280, 420, string(loc("chapter_select_lanswitch")), SAVE_SLOTS+4)
     }
     
     draw_set_font(loc_font("main"))

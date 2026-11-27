@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"InputVibrateStop",
   "parent":{
-    "name":"Actions",
-    "path":"folders/@Engine/External Libraries/Input Plug-Ins/Vibration/Actions.yy",
+    "name":"Vibration",
+    "path":"folders/@Engine/External Libraries/Input Plug-Ins/Vibration.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

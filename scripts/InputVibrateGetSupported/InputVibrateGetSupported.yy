@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"InputVibrateGetSupported",
   "parent":{
-    "name":"Setup",
-    "path":"folders/@Engine/External Libraries/Input Plug-Ins/Vibration/Setup.yy",
+    "name":"Vibration",
+    "path":"folders/@Engine/External Libraries/Input Plug-Ins/Vibration.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

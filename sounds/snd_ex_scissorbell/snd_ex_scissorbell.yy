@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.62129253,
+  "duration":0.7197506,
   "exportDir":"",
   "name":"snd_ex_scissorbell",
   "parent":{

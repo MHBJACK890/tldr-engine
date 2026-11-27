@@ -33,12 +33,9 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_kris_down",
-    "path":"sprites/spr_kris_down/spr_kris_down.yy",
+    "name":"spr_kris_down_light",
+    "path":"sprites/spr_kris_down_light/spr_kris_down_light.yy",
   },
-  "spriteMaskId":{
-    "name":"spr_kris_down",
-    "path":"sprites/spr_kris_down/spr_kris_down.yy",
-  },
+  "spriteMaskId":null,
   "visible":true,
 }

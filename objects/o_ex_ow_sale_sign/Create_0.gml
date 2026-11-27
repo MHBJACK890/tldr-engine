@@ -18,7 +18,7 @@ interaction_code = function() {
                     "* (You put the money on top of the sign.)",
                     "* (Thoroughly reading the instructions at the bottom...)",
                     "* (You reached into a bag full of items behind the sign.)",
-                    item_add(new ex_item_tesniongem())
+                    item_add(new ex_item_tensiongem())
                 ],, false)
                 cutscene_wait_dialogue_boxes(3)
                 
@@ -40,7 +40,7 @@ interaction_code = function() {
                         
                         cutscene_audio_play(snd_noise)
                         cutscene_dialogue([
-                            item_add(new ex_item_tesniongem())
+                            item_add(new ex_item_tensiongem())
                         ])
                         
                         cutscene_audio_play(snd_ominous)

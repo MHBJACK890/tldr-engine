@@ -3,9 +3,14 @@ function typer_chars_init()  {
     new typer_char_none().__initialize()
     new typer_char_susie().__initialize()
     new typer_char_susie_bangs().__initialize()
-    new typer_char_ralsei().__initialize()
+    new typer_char_digi().__initialize()
+    new typer_char_zeek().__initialize()
+	new typer_char_ralsei().__initialize()
     new typer_char_ralsei_hat().__initialize()
     new typer_char_noelle().__initialize()
+    new typer_char_mike().__initialize()
+    new typer_char_dean().__initialize()
+    new typer_char_rai().__initialize()
 }
 /// @desc creates a struct with a typer character
 function typer_char() constructor {
@@ -46,11 +51,63 @@ function typer_char_susie() : typer_char() constructor {
     face_sprite = spr_face_susie
     voice = snd_text_susie
 }
+
+function typer_char_rai() : typer_char() constructor {
+    name = "rai"
+    
+
+    //voice = snd_text_digi_vari2
+    voice = snd_text_rai
+ 
+    voice_pitch_calc = function() {
+        if irandom(2) == 2
+            return 1 - random(.2)
+        
+        return 1
+    }
+}
+
+
+function typer_char_digi() : typer_char() constructor {
+    name = "digi"
+    
+    face_sprite = spr_face_digi
+    //voice = snd_text_digi_vari2
+    voice = snd_text_digi_vari1
+ 
+    voice_pitch_calc = function() {
+        if irandom(2) == 2
+            return 1 - random(.2)
+        
+        return 1
+    }
+}
+
+
 function typer_char_susie_bangs() : typer_char() constructor {
     name = "susie_bangs"
     
     face_sprite = spr_face_susie_bangs
     voice = snd_text_susie
+}
+
+function typer_char_zeek() : typer_char() constructor {
+    name = "zeek"
+    
+    face_sprite = spr_face_zeek
+    voice = snd_text_zeek
+}
+function typer_char_mike() : typer_char() constructor {
+    name = "mike"
+    
+    face_sprite = spr_face_mike
+
+}
+function typer_char_dean() : typer_char() constructor {
+    name = "dean"
+    
+    face_sprite = spr_face_dean
+
 }
 
 function typer_char_ralsei() : typer_char() constructor {
@@ -71,4 +128,17 @@ function typer_char_noelle() : typer_char() constructor {
     
     face_sprite = spr_face_noelle
     voice = snd_text_noelle
+}
+
+function ex_typer_jack() : typer_char() constructor {
+    name = "jack"
+    
+    voice = snd_text_jack
+    voice_skip = 3
+    voice_pitch_calc = function() {
+        if irandom(2) == 2
+            return 1 - random(.2)
+        
+        return 1
+    }
 }

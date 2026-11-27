@@ -450,5 +450,17 @@ if command == "money_display" { // money_display(sell_type)      sell_type can b
 if command == "money_display_hide" { // money_display_hide
     instance_destroy(o_ui_money_display)
 }
-
+if command == "ten_word" { // ten_word(string)
+	var inst = instance_create(o_lb_tenword_text_word, x + xoff, y + yoff, depth)
+    
+    inst.sprite_index = asset_get_index($"spr_lb_tenword_{arg[0]}")
+    inst.gui = gui
+    inst.image_xscale = xscale/2
+    inst.image_yscale = yscale/2
+    
+	array_push(mychars, inst)
+	xoff += sprite_get_width(inst.sprite_index) * xscale/2
+	
+	pause = 5
+}
 argstrings = ""

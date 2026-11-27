@@ -237,10 +237,10 @@ function enemy_virovirokun() : enemy() constructor{
 		},
     ]
 	acts_special = {
-		susie: {
+		digi: {
 			exec: function(enemy_slot){
 				enc_enemy_add_spare(enemy_slot, 50)
-				cutscene_dialogue(loc("enemy_virovirokun_act_susie"))
+				cutscene_dialogue(loc("enemy_virovirokun_act_digi"))
 			},
 		},
 		ralsei: {
@@ -299,8 +299,8 @@ function enemy_killercar() : enemy() constructor{
 			}
 		},
 		{
-			name: "Susie's Idea",
-			party: ["susie"],
+			name: "Digi(?)'s Idea",
+			party: ["digi"],
 			desc: "Fatal",
             tp_cost: 32,
 			exec: function(slot, user) {
@@ -308,21 +308,21 @@ function enemy_killercar() : enemy() constructor{
 				cutscene_enc_wait(true)
 				
 				cutscene_dialogue([
-					"{char(susie, 21)}* I have an idea.",
+					"{char(digi, 21)}* I have an idea.",
 				])
-				cutscene_set_partysprite("susie", "spell")
+				cutscene_set_partysprite("digi", "spell")
 				cutscene_sleep(30)
-				cutscene_func(enc_hurt_enemy, [slot, 100 * party_getdata("susie", "attack") * party_getdata("susie", "magic"), user, snd_damage, true])
+				cutscene_func(enc_hurt_enemy, [slot, 100 * party_getdata("digi", "attack") * party_getdata("digi", "magic"), user, snd_damage, true])
 				cutscene_sleep(30)
 				
-                cutscene_set_partysprite("susie", "idle")
+                cutscene_set_partysprite("digi", "idle")
 				cutscene_enc_wait(false)
 				cutscene_play()
 			}
 		},
         {
             name: "Tell Story",
-            party: ["ralsei"],
+            party: ["digi"],
             desc: "Induce TIRED",
             exec: function(slot, user) {
                 cutscene_create()
@@ -424,4 +424,5 @@ function enemy_killercar() : enemy() constructor{
     })
     
     recruit = new enemy_recruit_killercar()
+	
 }

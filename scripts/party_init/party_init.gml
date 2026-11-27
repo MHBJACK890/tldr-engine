@@ -172,14 +172,14 @@ function party_m(_initialized_name) constructor {
 }
 
 function party_m_kris(_initialized_name) : party_m(_initialized_name) constructor {
-	name = "party_kris_name"
+	name = "Jack"
     action_letter = "party_kris_action_letter"
 	obj = o_actor_kris
 	
 	// colors
-	color = c_aqua
-	darkcolor = c_blue
-	iconcolor = #00A2E8
+	color = c_red
+	darkcolor = c_maroon
+	iconcolor = c_red
 	
 	// stats
 	lv =	save_get("chapter")
@@ -190,7 +190,7 @@ function party_m_kris(_initialized_name) : party_m(_initialized_name) constructo
         new party_power_stat_images("party_stat_guts", spr_ui_menu_icon_fire, 2),
 	]
 	
-	max_hp =	90
+	max_hp =	110
     hp =		max_hp
 	attack =	12
 	defense =	2
@@ -223,8 +223,9 @@ function party_m_kris(_initialized_name) : party_m(_initialized_name) constructo
 		attackready: spr_bkris_attackready,
 		defeat: spr_bkris_defeat,
 		defend: [spr_bkris_defend, true],
-		hurt: spr_bkris_hurt,
+		hurt: spr_bkris_hurt_1,
 		idle: spr_bkris_idle,
+		idle_select: spr_bjack_idle_1,
 		intro: [spr_bkris_intro, true],
 		introb: spr_bkris_introb,
 		itemuse: [spr_bkris_item, "idle", 1],
@@ -437,5 +438,347 @@ function party_m_noelle(_initialized_name) : party_m(_initialized_name) construc
 		victory: [spr_bnoelle_victory, true],
 		spare: [spr_bnoelle_act, "idle", 1],
 		attack_eff: spr_bnoelle_attackeff,
+	}
+}
+function party_m_digi(_initialized_name) : party_m(_initialized_name) constructor {
+	name = "Digi"
+    action_letter = "digi"
+	obj = o_actor_digi
+	
+	// colors
+	color = c_blue
+	darkcolor = c_blue
+	iconcolor = c_blue
+	
+	// stats
+	lv =	1
+	desc =	"Gorgon Monster.\nVery Energetic."
+	power_stats = [
+        new party_power_stat("Energy", spr_ui_menu_icon_ring, 1000),
+        new party_power_stat("Snarkiness", spr_ui_menu_icon_demon, 50),
+        new party_power_stat_images("Zap Power", spr_ui_menu_icon_ring, 5),
+	] 
+    
+    max_hp =	100
+	hp =		max_hp
+	attack =	4
+	defense =	1
+	magic =		14
+	element_resistance = {
+	}
+	
+	// inventory
+    weapon = new item_w_snowring()
+    armor1 = new item_a_silver_watch()
+    armor2 = new item_a_royal_pin()
+	spells = [
+		new item_s_healprayer(),
+		new item_s_pacify(),
+		new item_s_iceshock(),
+	]
+	
+	// sprites
+    s_name = "digi"
+	s_state =		""
+	s_substate =	""
+	s_icon =		spr_ui_digi_icon
+	s_icon_ow =		spr_ui_digi_head
+	s_icon_weapon = spr_ui_menu_weapon_ring
+	s_battle_intro =	0 // 1 for attack, 0 for full intro	
+	
+	battle_sprites = { // [sprite, whether stop at the end (or change to what sprite), (image speed of the upcoming sprite)]
+		act: [spr_bnoelle_act, true],
+		actready: spr_bnoelle_actready,
+		actend: [spr_bnoelle_actend, "idle", 1],
+		attack: [spr_bnoelle_attack, true],
+		attackready: spr_bnoelle_attackready,
+		defeat: spr_bnoelle_defeat,
+		defend: spr_bnoelle_defend,
+		hurt: spr_bdigi_hurt,
+		idle: spr_bdigi_idle_1,
+		idle_select: spr_bdigi_idle,
+		intro: [spr_bnoelle_intro, true],
+		introb: spr_noelle_right,
+		itemuse: [spr_bnoelle_item, "idle", 1],
+		itemready: spr_bnoelle_itemready,
+		spell: [spr_bnoelle_spell, "idle", 1],
+		spellready: spr_bnoelle_spellready,
+		victory: [spr_bnoelle_victory, true],
+		spare: [spr_bnoelle_act, "idle", 1],
+		attack_eff: spr_bkris_attackeff,
+	}
+}
+function party_m_torrent(_initialized_name) : party_m(_initialized_name) constructor {
+	name = "Torr."
+    action_letter = "party_torrent_action_letter"
+	obj = o_actor_torrent
+	
+	// colors
+	color = #f1641f
+	darkcolor = #f1641f
+	iconcolor = #f1641f
+	
+	// stats
+	lv =	save_get("chapter")
+	desc =	"Dragonborn\nAlso new here"
+	power_stats = [
+        new party_power_stat("party_susie_stat_rudeness", spr_ui_menu_icon_demon, 89),
+        new party_power_stat("party_susie_stat_purple", spr_ui_menu_icon_demon, "Yes"),
+        new party_power_stat_images("party_stat_guts", spr_ui_menu_icon_fire, 3),
+	]
+	
+	max_hp =	150
+    hp =        max_hp
+	attack =	16
+	defense =	2
+	magic =		1
+	element_resistance = {
+	}
+	
+	// inventory
+    weapon = new item_w_mane_ax()
+    armor1 = new item_a_ambercard()
+    armor2 = new item_a_ambercard()
+	spells = [
+		new item_s_rudebuster(),
+        new item_s_susieheal({progress: 3, uses: 0}),
+        new item_s_scythemare()
+	]
+	
+	// sprites
+    s_name = "torrent"
+	s_state =		"" // serious, eyes, serious_eyes, bangs
+	s_substate =	""
+	s_icon =		spr_ui_torrent_icon
+	s_icon_ow =		spr_ui_torrent_head
+	s_icon_weapon = spr_ui_menu_weapon_axe
+	s_battle_intro =	1 // 1 for attack, 0 for full intro	
+	
+	battle_sprites = { // [sprite, whether stop at the end (or change to what sprite), (image speed of the upcoming sprite)]
+		act: [spr_bsusie_act, true],
+		actready: spr_bsusie_actready,
+		actend: [spr_bsusie_actend, "idle", 1],
+		attack: [spr_bsusie_attack, true],
+		attackready: spr_bsusie_attackready,
+		defeat: spr_bsusie_defeat,
+		defend: [spr_bsusie_defend, true],
+		hurt: spr_bsusie_hurt,
+		idle: spr_btorrent_idle,
+		intro: spr_susie_right,
+		introb: spr_susie_right,
+		itemuse: [spr_bsusie_item, "idle", 1],
+		itemready: spr_bsusie_itemready,
+		spell: [spr_bsusie_spell, "idle", 1],
+		spellready: spr_bsusie_spellready,
+		victory: [spr_bsusie_victory, true],
+		spare: [spr_bsusie_act, "idle", 1],
+		attack_eff: spr_bsusie_attackeff,
+				
+		rudebuster: [spr_bsusie_rudebuster, 14],
+	}
+}
+
+function party_m_zeek(_initialized_name) : party_m(_initialized_name) constructor {
+	name = "Zeek"
+    action_letter = "Z"
+	obj = o_actor_zeek
+	
+	// colors
+	color = c_orange
+	darkcolor = c_orange
+	iconcolor = c_orange
+	
+	// stats
+	lv =	save_get("chapter")
+	desc =	"Hamster Monster\nAnnoying as $%&#."
+	power_stats = [
+        new party_power_stat("Nerdiness", spr_ui_menu_icon_downb, 200),
+        new party_power_stat("Fluffy", spr_ui_menu_icon_fluff, 100),
+        new party_power_stat_images("Annoyingness", spr_ui_menu_icon_demon, "Y E S ."),
+	]
+	
+	max_hp =	130
+    hp =        max_hp
+	attack =	16
+	defense =	2
+	magic =		1
+	element_resistance = {
+	}
+	
+	// inventory
+    weapon = new item_w_mane_ax()
+    armor1 = new item_a_ambercard()
+    armor2 = new item_a_ambercard()
+	spells = [
+		new item_s_healprayer()
+	]
+	
+	// sprites
+    s_name = "zeek"
+	s_state =		"" // serious, eyes, serious_eyes, bangs
+	s_substate =	""
+	s_icon =		spr_ui_zeek_icon
+	s_icon_ow =		spr_ui_zeek_head
+	s_icon_weapon = spr_ui_menu_weapon_axe
+	s_battle_intro =	1 // 1 for attack, 0 for full intro	
+	
+	battle_sprites = { // [sprite, whether stop at the end (or change to what sprite), (image speed of the upcoming sprite)]
+		act: [spr_bsusie_act, true],
+		actready: spr_bsusie_actready,
+		actend: [spr_bsusie_actend, "idle", 1],
+		attack: [spr_bsusie_attack, true],
+		attackready: spr_bsusie_attackready,
+		defeat: spr_bsusie_defeat,
+		defend: [spr_bsusie_defend, true],
+		hurt: spr_bsusie_hurt,
+		idle: spr_bsusie_idle,
+		intro: spr_susie_right,
+		introb: spr_susie_right,
+		itemuse: [spr_bsusie_item, "idle", 1],
+		itemready: spr_bsusie_itemready,
+		spell: [spr_bsusie_spell, "idle", 1],
+		spellready: spr_bsusie_spellready,
+		victory: [spr_bsusie_victory, true],
+		spare: [spr_bsusie_act, "idle", 1],
+		attack_eff: spr_bsusie_attackeff,
+				
+		rudebuster: [spr_bsusie_rudebuster, 14],
+	}
+}
+
+
+function party_m_rai(_initialized_name) : party_m(_initialized_name) constructor {
+	name = "Rai"
+    action_letter = "R"
+	obj = o_actor_rai
+	
+	// colors
+	color = c_navy
+	darkcolor = c_navy
+	iconcolor = c_navy
+	
+	// stats
+	lv =	save_get("chapter")
+	desc =	"Gorgon Monster\nOverprotective."
+	power_stats = [
+        new party_power_stat("Protectiveness", spr_ui_menu_icon_exclamation, 200),
+        new party_power_stat("Bossiness", spr_ui_menu_icon_demon, 100),
+        new party_power_stat_images("Zap Power", spr_ui_menu_icon_ring, 3),
+	]
+	
+	max_hp =	120
+    hp =        max_hp
+	attack =	16
+	defense =	2
+	magic =		1
+	element_resistance = {
+	}
+	
+	// inventory
+    weapon = new item_w_mane_ax()
+    armor1 = new item_a_ambercard()
+    armor2 = new item_a_ambercard()
+	spells = [
+		new item_s_healprayer()
+	]
+	
+	// sprites
+    s_name = "rai"
+	s_state =		"" // serious, eyes, serious_eyes, bangs
+	s_substate =	""
+	s_icon =		spr_ui_rai_icon
+	s_icon_ow =		spr_ui_rai_head
+	s_icon_weapon = spr_ui_menu_weapon_ring
+	s_battle_intro =	1 // 1 for attack, 0 for full intro	
+	
+	battle_sprites = { // [sprite, whether stop at the end (or change to what sprite), (image speed of the upcoming sprite)]
+		act: [spr_bsusie_act, true],
+		actready: spr_bsusie_actready,
+		actend: [spr_bsusie_actend, "idle", 1],
+		attack: [spr_bsusie_attack, true],
+		attackready: spr_bsusie_attackready,
+		defeat: spr_bsusie_defeat,
+		defend: [spr_bsusie_defend, true],
+		hurt: spr_bsusie_hurt,
+		idle: spr_bsusie_idle,
+		intro: spr_susie_right,
+		introb: spr_susie_right,
+		itemuse: [spr_bsusie_item, "idle", 1],
+		itemready: spr_bsusie_itemready,
+		spell: [spr_bsusie_spell, "idle", 1],
+		spellready: spr_bsusie_spellready,
+		victory: [spr_bsusie_victory, true],
+		spare: [spr_bsusie_act, "idle", 1],
+		attack_eff: spr_bsusie_attackeff,
+				
+		rudebuster: [spr_bsusie_rudebuster, 14],
+	}
+}
+
+function party_m_dean(_initialized_name) : party_m(_initialized_name) constructor {
+	name = "Dr. Dean"
+    action_letter = "D"
+	obj = o_actor_dean
+	
+	// colors
+	color = c_navy
+	darkcolor = c_navy
+	iconcolor = c_navy
+	
+	// stats
+	lv =	save_get("chapter")
+	desc =	"Digi's Father\nOverprotective."
+	power_stats = [
+        new party_power_stat("Stoicness", spr_ui_menu_icon_blank, 200),
+        new party_power_stat("Bossiness", spr_ui_menu_icon_exclamation, 200),
+        new party_power_stat_images("Knowledge", spr_ui_menu_icon_up, 400),
+	]
+	
+	max_hp =	120
+    hp =        max_hp
+	attack =	16
+	defense =	2
+	magic =		1
+	element_resistance = {
+	}
+	
+	// inventory
+    weapon = new item_w_mane_ax()
+    armor1 = new item_a_ambercard()
+    armor2 = new item_a_ambercard()
+	spells = [
+		new item_s_healprayer()
+	]
+	
+	// sprites
+    s_name = "dean"
+	s_state =		"" // serious, eyes, serious_eyes, bangs
+	s_substate =	""
+	s_icon =		spr_ui_rai_icon
+	s_icon_ow =		spr_ui_rai_head
+	s_icon_weapon = spr_ui_menu_weapon_ring
+	s_battle_intro =	1 // 1 for attack, 0 for full intro	
+	
+	battle_sprites = { // [sprite, whether stop at the end (or change to what sprite), (image speed of the upcoming sprite)]
+		act: [spr_bsusie_act, true],
+		actready: spr_bsusie_actready,
+		actend: [spr_bsusie_actend, "idle", 1],
+		attack: [spr_bsusie_attack, true],
+		attackready: spr_bsusie_attackready,
+		defeat: spr_bsusie_defeat,
+		defend: [spr_bsusie_defend, true],
+		hurt: spr_bsusie_hurt,
+		idle: spr_bsusie_idle,
+		intro: spr_susie_right,
+		introb: spr_susie_right,
+		itemuse: [spr_bsusie_item, "idle", 1],
+		itemready: spr_bsusie_itemready,
+		spell: [spr_bsusie_spell, "idle", 1],
+		spellready: spr_bsusie_spellready,
+		victory: [spr_bsusie_victory, true],
+		spare: [spr_bsusie_act, "idle", 1],
+		attack_eff: spr_bsusie_attackeff,
+				
+		rudebuster: [spr_bsusie_rudebuster, 14],
 	}
 }

@@ -7,5 +7,5 @@
 function InputDeviceGetRebinding(_device)
 {
     static _rebindingMap = __InputSystem().__rebindingMap;
-    return is_struct(_rebindingMap[? _device]);
+    return _rebindingMap[? _device] ?? false;
 }

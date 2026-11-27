@@ -4,7 +4,7 @@
 
 function InputDeviceStopAllRebinding()
 {
-    var _array = InputDeviceEnumerate();
+    var _array = InputDeviceEnumerate(false);
     var _i = 0;
     repeat(array_length(_array))
     {

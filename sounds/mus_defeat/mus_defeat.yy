@@ -10,7 +10,7 @@
   "compression":3,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":50.347847,
+  "duration":87.32735,
   "exportDir":"",
   "name":"mus_defeat",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"mus_defeat.ogg",
+  "soundFile":"mus_defeat.mp3",
   "volume":1.0,
 }

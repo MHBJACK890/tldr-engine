@@ -25,6 +25,7 @@ function cutscene(_local = true) constructor {
         if local && start_room != room {
             destroy();
             return false;
+            return false;
         }
         
         if !is_undefined(current_event) {

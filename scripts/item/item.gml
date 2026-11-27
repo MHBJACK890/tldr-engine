@@ -45,7 +45,7 @@ function item() constructor {
 	
 	buy_price = 0 // can be callable
     sell_price = undefined // can be callable. if undefined, will be sold for half its buy price
-    shop_in_stock = infinity // determines whether a shop item is in stock. if set to real, shows how much of it can be sold
+    shop_in_stock = 999999999999 // determines whether a shop item is in stock. if set to real, shows how much of it can be sold
     can_sell = true // determines whether it can be sold to vendors
 }
 
@@ -246,10 +246,10 @@ function item_get_in_stock(item_struct) {
     if is_undefined(item_struct)
         return 0
     if !struct_exists(item_struct, "shop_in_stock")
-        return infinity
+        return 999999999999999999
     
     if is_undefined(item_struct.shop_in_stock)
-        return infinity
+        return 999999999999999999
 	return variable_callable_to_value(item_struct.shop_in_stock);
 }
 
@@ -554,12 +554,12 @@ function item_spell_get_index(_item_ref, _party_name) {
  */
 function item_spell_reload(_party_name, _spell_index, _data = undefined) {
     var __iteminst = asset_get_index(instanceof(party_getdata(_party_name, "spells")[_spell_index]))
-    var _n = {}
+    var _n = undefined
     
     if !is_undefined(_data)
-		with (_n) script_execute(__iteminst, _data) // call the constructor from the script
+        _n = new __iteminst(_data)
     else 
-    	with (_n) script_execute(__iteminst)
+    	_n = new __iteminst()
         
     party_getdata(_party_name, "spells")[_spell_index] = _n
 }

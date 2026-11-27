@@ -9,12 +9,9 @@ function InputVibrateGetSupported(_playerIndex = 0)
 {
     static _deviceMap = __InputVibrateSystem().__deviceMap;
     
-    if (InputPlayerIsConnected(_playerIndex) && InputPlayerUsingGamepad(_playerIndex))
+    with(_deviceMap[? InputPlayerGetDevice(_playerIndex)])
     {
-        with(_deviceMap[? InputPlayerGetDevice(_playerIndex)])
-        {
-            return __supported;
-        }
+        return __supported;
     }
     
     return false;
