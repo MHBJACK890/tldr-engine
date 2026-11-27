@@ -13,10 +13,7 @@
     "name":"bullets",
     "path":"folders/zzz Examples/Objects/enc/bullets.yy",
   },
-  "parentObjectId":{
-    "name":"o_enc_bullet",
-    "path":"objects/o_enc_bullet/o_enc_bullet.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

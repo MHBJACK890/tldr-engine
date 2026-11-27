@@ -13,10 +13,7 @@
     "name":"church",
     "path":"folders/zzz Examples/Objects/ow/church.yy",
   },
-  "parentObjectId":{
-    "name":"o_ow_interactable",
-    "path":"objects/o_ow_interactable/o_ow_interactable.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

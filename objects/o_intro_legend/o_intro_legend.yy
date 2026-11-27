@@ -15,10 +15,7 @@
     "name":"objects",
     "path":"folders/zzz Intro Sequences/objects.yy",
   },
-  "parentObjectId":{
-    "name":"o_intro",
-    "path":"objects/o_intro/o_intro.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

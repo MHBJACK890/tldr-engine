@@ -10,7 +10,7 @@
   "compression":3,
   "compressionQuality":6,
   "conversionMode":0,
-  "duration":75.42857,
+  "duration":96.269936,
   "exportDir":"",
   "name":"mus_battle",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"mus_battle.ogg",
+  "soundFile":"mus_battle.WAV",
   "volume":1.0,
 }

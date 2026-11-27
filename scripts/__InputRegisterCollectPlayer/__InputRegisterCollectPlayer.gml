@@ -217,11 +217,11 @@ function __InputRegisterCollectPlayer()
                                     {
                                         if (mouse_check_button(_binding)) _newHeld = true;
                                     }
-                                    else if (_binding == mb_wheel_up)
+                                    else if (_binding == mb_side2)
                                     {
                                         if (mouse_wheel_up()) _newHeld = true;
                                     }
-                                    else if (_binding == mb_wheel_down)
+                                    else if (_binding == mb_side1)
                                     {
                                         if (mouse_wheel_down()) _newHeld = true;
                                     }
@@ -266,11 +266,11 @@ function __InputRegisterCollectPlayer()
                                     {
                                         if (mouse_check_button(_binding)) _newHeld = true;
                                     }
-                                    else if (_binding == mb_wheel_up)
+                                    else if (_binding == mb_side1)
                                     {
                                         if (mouse_wheel_up()) _newHeld = true;
                                     }
-                                    else if (_binding == mb_wheel_down)
+                                    else if (_binding == mb_side2)
                                     {
                                         if (mouse_wheel_down()) _newHeld = true;
                                     }

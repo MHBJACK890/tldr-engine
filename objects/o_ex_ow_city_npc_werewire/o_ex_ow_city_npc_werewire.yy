@@ -11,10 +11,7 @@
     "name":"city",
     "path":"folders/zzz Examples/Objects/ow/city.yy",
   },
-  "parentObjectId":{
-    "name":"o_ow_npc",
-    "path":"objects/o_ow_npc/o_ow_npc.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

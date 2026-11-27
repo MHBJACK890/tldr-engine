@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_lb_tenword_prize",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.9284127,
+  "exportDir":"",
+  "name":"snd_lb_tenword_prize",
+  "parent":{
+    "name":"sounds",
+    "path":"folders/@Libraries/lb_tenna_words/sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_lb_tenword_prize.mp3",
+  "volume":1.0,
+}

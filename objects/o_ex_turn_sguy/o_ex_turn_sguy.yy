@@ -14,10 +14,7 @@
     "name":"turns",
     "path":"folders/zzz Examples/Objects/enc/turns.yy",
   },
-  "parentObjectId":{
-    "name":"o_turn",
-    "path":"objects/o_turn/o_turn.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

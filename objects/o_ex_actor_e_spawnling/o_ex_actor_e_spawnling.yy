@@ -11,10 +11,7 @@
     "name":"enemies",
     "path":"folders/zzz Examples/Objects/actors/enemies.yy",
   },
-  "parentObjectId":{
-    "name":"o_actor_e",
-    "path":"objects/o_actor_e/o_actor_e.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
