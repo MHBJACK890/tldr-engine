@@ -14,7 +14,10 @@
     "name":"dforest",
     "path":"folders/zzz Examples/Objects/ow/dforest.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"o_dodge_bullet",
+    "path":"objects/o_dodge_bullet/o_dodge_bullet.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

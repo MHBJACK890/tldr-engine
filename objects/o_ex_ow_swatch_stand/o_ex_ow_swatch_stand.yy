@@ -12,7 +12,10 @@
     "name":"test",
     "path":"folders/zzz Examples/Objects/ow/test.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"o_ow_npc",
+    "path":"objects/o_ow_npc/o_ow_npc.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

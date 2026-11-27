@@ -13,7 +13,10 @@
     "name":"church",
     "path":"folders/zzz Examples/Objects/ow/church.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"o_dev_climb_tile",
+    "path":"objects/o_dev_climb_tile/o_dev_climb_tile.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

@@ -31,7 +31,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_soul",
+    "path":"sprites/spr_soul/spr_soul.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

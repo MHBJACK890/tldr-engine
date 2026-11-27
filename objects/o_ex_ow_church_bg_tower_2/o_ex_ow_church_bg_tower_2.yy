@@ -11,7 +11,10 @@
     "name":"church",
     "path":"folders/zzz Examples/Objects/ow/church.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"o_ow_parallax",
+    "path":"objects/o_ow_parallax/o_ow_parallax.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

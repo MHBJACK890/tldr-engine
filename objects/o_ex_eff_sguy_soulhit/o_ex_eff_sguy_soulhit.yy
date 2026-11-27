@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_bnoelle_attackeff",
+    "path":"sprites/spr_bnoelle_attackeff/spr_bnoelle_attackeff.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

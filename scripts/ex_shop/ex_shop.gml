@@ -17,12 +17,12 @@ function ex_shop_color_cafe() : shop() constructor {
     
     items = [
         new ex_item_butjuice(),
-        //new ex_item_spagetticode(),
-        //new ex_item_a_bshotbowtie(),
-        //new item_a_royal_pin()
+        new ex_item_spagetticode(),
+        new ex_item_a_bshotbowtie(),
+        new item_a_royal_pin()
     ]
-    //items[2].shop_in_stock = 3
-    //items[3].shop_in_stock = 1
+    items[2].shop_in_stock = 3
+    items[3].shop_in_stock = 1
     
     options = [
         new shop_option_buy(

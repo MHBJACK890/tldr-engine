@@ -9,8 +9,8 @@ function __InputCreateKbmBindingNameMap()
     ds_map_add(_map, mb_right,      "mouse button right");
     ds_map_add(_map, mb_side1,      "mouse button forward");
     ds_map_add(_map, mb_side2,      "mouse button back");
-    ds_map_add(_map, mouse_wheel_up(),   "mouse wheel up");
-    ds_map_add(_map, mouse_wheel_down(), "mouse wheel down");
+    ds_map_add(_map, mb_wheel_up,   "mouse wheel up");
+    ds_map_add(_map, mb_wheel_down, "mouse wheel down");
     
     ds_map_add(_map, vk_backtick,   "`");
     ds_map_add(_map, vk_hyphen,     "-");

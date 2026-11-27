@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":10.983039,
+  "duration":10.892858,
   "exportDir":"",
   "name":"snd_intro_noise",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_intro_noise.WAV",
+  "soundFile":"snd_intro_noise.ogg",
   "volume":1.0,
 }

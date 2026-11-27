@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_default",
+    "path":"sprites/spr_default/spr_default.yy",
+  },
   "spriteMaskId":null,
   "visible":false,
 }

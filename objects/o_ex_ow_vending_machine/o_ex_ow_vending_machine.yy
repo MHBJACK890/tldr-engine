@@ -11,7 +11,10 @@
     "name":"test",
     "path":"folders/zzz Examples/Objects/ow/test.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"o_ow_interactable",
+    "path":"objects/o_ow_interactable/o_ow_interactable.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

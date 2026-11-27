@@ -11,7 +11,10 @@
     "name":"party",
     "path":"folders/@Engine/objects/actors/party.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"o_actor",
+    "path":"objects/o_actor/o_actor.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -29,7 +32,13 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
-  "spriteMaskId":null,
+  "spriteId":{
+    "name":"spr_kris_down",
+    "path":"sprites/spr_kris_down/spr_kris_down.yy",
+  },
+  "spriteMaskId":{
+    "name":"spr_kris_down",
+    "path":"sprites/spr_kris_down/spr_kris_down.yy",
+  },
   "visible":true,
 }

@@ -138,16 +138,8 @@ array_push(global.key_items, new item_key_cell_phone())
 // ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 party_init()
-
-party_m_initialize("digi", party_m_digi)
-party_m_initialize("torr", party_m_torrent)
-party_m_initialize("zeek", party_m_zeek)
-party_m_initialize("rai", party_m_rai)
-party_m_initialize("dean", party_m_dean)
-
-
 global.party_names = [   // <-- if you wish to change the default team members, change them here
-    "kris", "digi"
+    "kris", "susie", "ralsei"
 ]
 party_apply_equipment()
 

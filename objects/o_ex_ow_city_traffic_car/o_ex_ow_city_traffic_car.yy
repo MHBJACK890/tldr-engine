@@ -15,7 +15,10 @@
     "name":"city",
     "path":"folders/zzz Examples/Objects/ow/city.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"o_block",
+    "path":"objects/o_block/o_block.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

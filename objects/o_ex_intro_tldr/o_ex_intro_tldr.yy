@@ -13,7 +13,10 @@
     "name":"intros",
     "path":"folders/zzz Examples/Objects/misc/intros.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"o_intro",
+    "path":"objects/o_intro/o_intro.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

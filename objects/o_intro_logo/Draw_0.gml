@@ -23,9 +23,9 @@ if timer % 2 == 0 {
                     var _x_off2 = factor * 40*sin(siner/5 + i/3 + 0.6);
                     var _x_off3 = factor * 40*sin(siner/5 + i/3 + 0.6);
                     
-                    //draw_sprite_part_ext(sprite_index, 0, 0, i, sprite_width, 2, (x+_x_off-sprite_width/2)*2, (y+i-sprite_height/2+_yoff_logo)*2, 0.5, 0.5, c_white, (1-factor)/2);
-                    //draw_sprite_part_ext(sprite_index, 0, 0, i, sprite_width, 2, (x+_x_off2-sprite_width/2)*2, (y+i-sprite_height/2+_yoff_logo)*2, 0.5, 0.5, c_white, (1-factor)/2);
-                    //draw_sprite_part_ext(sprite_index, 0, 0, i, sprite_width, 2, (x+_x_off3-sprite_width/2)*2, (y+i-sprite_height/2+_yoff_logo)*2, 0.5, 0.5, c_white, (1-factor)/2);	
+                    draw_sprite_part_ext(sprite_index, 0, 0, i, sprite_width, 2, (x+_x_off-sprite_width/2)*2, (y+i-sprite_height/2+_yoff_logo)*2, 2, 2, c_white, (1-factor)/2);
+                    draw_sprite_part_ext(sprite_index, 0, 0, i, sprite_width, 2, (x+_x_off2-sprite_width/2)*2, (y+i-sprite_height/2+_yoff_logo)*2, 2, 2, c_white, (1-factor)/2);
+                    draw_sprite_part_ext(sprite_index, 0, 0, i, sprite_width, 2, (x+_x_off3-sprite_width/2)*2, (y+i-sprite_height/2+_yoff_logo)*2, 2, 2, c_white, (1-factor)/2);	
                     
                     if show_chapter {
                         draw_sprite_part_ext(spr_intro_chapter_number, global.chapter, 0, i, _logo_width, 2, (x+_x_off-_logo_width/2)*2, (y+i+_yoff_chtext)*2, 2, 2, c_white, (1-factor)/2);
@@ -36,7 +36,7 @@ if timer % 2 == 0 {
             break;
                 
             case 1:
-                //draw_sprite_ext(sprite_index, 0, x*2, y*2+_yoff_logo*2, 1, 1, 0, c_white, 1);
+                draw_sprite_ext(sprite_index, 0, x*2, y*2+_yoff_logo*2, 2, 2, 0, c_white, 1);
                 
                 if show_chapter
                     draw_sprite_ext(spr_intro_chapter_number, global.chapter, x*2, y*2+_yoff_chtext*2, 2, 2, 0, c_white, 1);
@@ -45,7 +45,7 @@ if timer % 2 == 0 {
             case 2:
                 var _min_a = min(siner/30, 0.14);
                 
-                //draw_sprite_ext(sprite_index, 0, x*2, y*2+_yoff_logo*2, 1, 1, 0, c_white, ab);
+                draw_sprite_ext(sprite_index, 0, x*2, y*2+_yoff_logo*2, 2, 2, 0, c_white, ab);
                 if show_chapter
                     draw_sprite_ext(spr_intro_chapter_number, global.chapter, x*2, y*2+_yoff_chtext*2, 2, 2, 0, c_white, ab);
                 
@@ -53,10 +53,10 @@ if timer % 2 == 0 {
                     var _xoff = sin(siner/8+i/2) * i*factor2
                     var _yoff = cos(siner/8+i/2) * i*factor2
                     
-                    //draw_sprite_ext(sprite_index, 0, (x-_xoff)*2, (y-_yoff+_yoff_logo)*2, 1, 1, 0, c_white, _min_a*aa);
-                    //draw_sprite_ext(sprite_index, 0, (x+_xoff)*2, (y-_yoff+_yoff_logo)*2, 1, 1, 0, c_white, _min_a*aa);
-                    //draw_sprite_ext(sprite_index, 0, (x-_xoff)*2, (y+_yoff+_yoff_logo)*2, 1, 1, 0, c_white, _min_a*aa);
-                    //draw_sprite_ext(sprite_index, 0, (x+_xoff)*2, (y+_yoff+_yoff_logo)*2, 1, 1, 0, c_white, _min_a*aa);
+                    draw_sprite_ext(sprite_index, 0, (x-_xoff)*2, (y-_yoff+_yoff_logo)*2, 2, 2, 0, c_white, _min_a*aa);
+                    draw_sprite_ext(sprite_index, 0, (x+_xoff)*2, (y-_yoff+_yoff_logo)*2, 2, 2, 0, c_white, _min_a*aa);
+                    draw_sprite_ext(sprite_index, 0, (x-_xoff)*2, (y+_yoff+_yoff_logo)*2, 2, 2, 0, c_white, _min_a*aa);
+                    draw_sprite_ext(sprite_index, 0, (x+_xoff)*2, (y+_yoff+_yoff_logo)*2, 2, 2, 0, c_white, _min_a*aa);
                     
                     if show_chapter {
                         draw_sprite_ext(spr_intro_chapter_number, global.chapter, (x-_xoff)*2, (y-_yoff+_yoff_chtext)*2, 2, 2, 0, c_white, _min_a*aa);
@@ -66,7 +66,7 @@ if timer % 2 == 0 {
                     }
                 }
                 
-                //draw_sprite_ext(sprite_index, 1, x*2, (y+_yoff_logo)*2, 1, 1, 0, c_white, ab);
+                draw_sprite_ext(sprite_index, 1, x*2, (y+_yoff_logo)*2, 2, 2, 0, c_white, ab);
             break;
         }
     
