@@ -31,7 +31,7 @@ trigger_code = function() {
 	//cutscene_set_variable(o_actor_dean, "sprite_index", spr_dean_down_light)
 	cutscene_dialogue([
 	"{char(dean, 0)}* ...It appears half the class is missing.",
-	"{char(dean, 0)}* If no other students enter, then I shall start the lesson early.",
+	"{char(dean, 0)}* If no other students enter, then I shall start the introductions early.",
 	"{char(dean, 0)}* ...I'll give it to the count of five.",
 	"{char(dean, 0)}* One...{s(60)}Two...{s(60)}Thre-{e}"
 	])
@@ -77,9 +77,13 @@ trigger_code = function() {
 	cutscene_actor_override(o_actor_zeek, true)
 	cutscene_sleep(45)
 	cutscene_dialogue([
-	"{char(dean, 0)}* ...You should know the drill from your high school.",
+	"{char(dean, 0)}* ...You should know the supplies from your preparation email.",
 	"{char(dean, 0)}* Get out your math textbooks. Page 10.",
-	"{char(dean, 0)}* Your instructor should be here...shortly, I'd hope."
+	"{char(dean, 0)}* Your professer should be here...shortly, I'd hope.",
+	"{char(dean, 0)}* In the meantime, feel free to introduce yourselves.",
+	"{char(dean, 0)}* "
+	
+
 	])
 	
 	cutscene_play()
